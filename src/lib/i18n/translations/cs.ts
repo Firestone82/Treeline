@@ -441,6 +441,41 @@ const cs: Translation = {
 		},
 	},
 
+	seo: {
+		titleDefault: 'Treeline – Interaktivní vizualizace datových struktur a algoritmů',
+		description:
+			'Treeline je bezplatný interaktivní nástroj pro výuku datových struktur a třídicích i vyhledávacích algoritmů. Sledujte každý krok binárních vyhledávacích stromů, AVL, červeno-černých a B-stromů, hald, spojových seznamů, zásobníků, front i třídění jako quicksort, merge sort a heap sort.',
+		keywords:
+			'datové struktury, algoritmy, vizualizace algoritmů, vizualizace datových struktur, třídicí algoritmy, vyhledávací algoritmy, binární vyhledávací strom, AVL strom, červeno-černý strom, B-strom, halda, spojový seznam, zásobník, fronta, bubble sort, selection sort, insertion sort, merge sort, quicksort, heap sort, binární vyhledávání, lineární vyhledávání, informatika, učit se algoritmy interaktivně',
+		about: 'Zjistěte více o Treeline – bezplatném open-source nástroji pro interaktivní vizualizaci datových struktur a algoritmů, vytvořeném jako diplomová práce.',
+		dataStructures: {
+			'binary-search-tree':
+				'Vizualizujte binární vyhledávací strom (BST) krok za krokem. Vkládejte, vyhledávejte a odebírejte hodnoty a sledujte, jak se strom mění v reálném čase.',
+			'avl-tree':
+				'Interaktivní vizualizace AVL stromu. Sledujte, jak rotace udržují strom vyvážený po každém vložení a odebrání, krok za krokem.',
+			'red-black-tree':
+				'Interaktivní vizualizace červeno-černého stromu. Sledujte přebarvování a rotace, které udržují strom vyvážený při vkládání a mazání.',
+			'b-tree': 'Interaktivní vizualizace B-stromu. Sledujte štěpení uzlů, slučování a posun klíčů při vkládání a odebírání hodnot.',
+			heap: 'Interaktivní vizualizace binární haldy. Vkládejte hodnoty, odebírejte kořen a sledujte, jak heapify udržuje vlastnost max-haldy.',
+			'linked-list':
+				'Interaktivní vizualizace spojového seznamu. Vkládejte na začátek či konec, vyhledávejte a odebírejte uzly a sledujte aktualizaci ukazatelů.',
+			stack: 'Interaktivní vizualizace zásobníku. Pomocí operací push, pop a peek pochopíte princip LIFO (poslední dovnitř, první ven).',
+			queue: 'Interaktivní vizualizace fronty. Pomocí operací enqueue, dequeue a peek pochopíte princip FIFO (první dovnitř, první ven).',
+		},
+		sorting: {
+			bubble: 'Vizualizujte bubble sort krok za krokem s ovládáním přehrávání, zvýrazněním pseudokódu a různými rozloženími dat.',
+			selection:
+				'Vizualizujte selection sort krok za krokem s ovládáním přehrávání, zvýrazněním pseudokódu a různými rozloženími dat.',
+			insertion:
+				'Vizualizujte insertion sort krok za krokem s ovládáním přehrávání, zvýrazněním pseudokódu a různými rozloženími dat.',
+			merge: 'Vizualizujte merge sort krok za krokem s ovládáním přehrávání, zvýrazněním pseudokódu a různými rozloženími dat.',
+			quick: 'Vizualizujte quicksort krok za krokem s ovládáním přehrávání, zvýrazněním pseudokódu a různými rozloženími dat.',
+			heap: 'Vizualizujte heap sort krok za krokem s ovládáním přehrávání, zvýrazněním pseudokódu a různými rozloženími dat.',
+			searching: 'Vizualizujte lineární a binární vyhledávání krok za krokem s nastavitelným cílem a ovládáním přehrávání.',
+			comparison: 'Porovnejte třídicí algoritmy vedle sebe na různých datových sadách a zvažte porovnání, výměny i rychlost.',
+		},
+	},
+
 	description: {
 		title: 'Popis',
 		noJs: 'Obsah popisu se načítá dynamicky a JavaScript je momentálně vypnutý.',

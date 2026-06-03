@@ -6,6 +6,12 @@ declare global {
 		// interface Locals {}
 		interface PageData {
 			pageTitle?: string;
+			/** Full `<title>` override; takes precedence over `pageTitle`. */
+			metaTitle?: string;
+			/** Meta description for the current page. */
+			metaDescription?: string;
+			/** Comma separated meta keywords for the current page. */
+			metaKeywords?: string;
 		}
 		// interface PageState {}
 		// interface Platform {}

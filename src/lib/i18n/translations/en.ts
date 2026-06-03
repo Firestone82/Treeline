@@ -440,6 +440,42 @@ const en = {
 		},
 	},
 
+	seo: {
+		titleDefault: 'Treeline – Interactive Data Structure & Algorithm Visualizer',
+		description:
+			'Treeline is a free, interactive visualizer for learning data structures, sorting, and searching algorithms. Watch every step of binary search trees, AVL, red-black and B-trees, heaps, linked lists, stacks, queues, and sorts like quicksort, merge sort, and heap sort.',
+		keywords:
+			'data structures, algorithms, algorithm visualizer, data structure visualization, sorting algorithms, searching algorithms, binary search tree, AVL tree, red-black tree, B-tree, heap, linked list, stack, queue, bubble sort, selection sort, insertion sort, merge sort, quicksort, heap sort, binary search, linear search, computer science, learn algorithms interactively',
+		about: "Learn about Treeline, a free and open-source interactive tool for visualizing data structures and algorithms, built as a Master's thesis project.",
+		dataStructures: {
+			'binary-search-tree':
+				'Visualize a binary search tree (BST) step by step. Insert, find, and remove values and watch the tree reshape in real time.',
+			'avl-tree':
+				'Interactive AVL tree visualization. See how rotations keep the tree height-balanced after every insertion and deletion, one step at a time.',
+			'red-black-tree':
+				'Interactive red-black tree visualization. Follow the recoloring and rotations that keep the tree balanced during inserts and deletes.',
+			'b-tree': 'Interactive B-tree visualization. Watch node splits, merges, and key promotions as you insert and remove values.',
+			heap: 'Interactive binary heap visualization. Insert values, extract the root, and watch heapify maintain the max-heap property.',
+			'linked-list':
+				'Interactive linked list visualization. Insert at the head or tail, find, and remove nodes while pointers update in real time.',
+			stack: 'Interactive stack visualization. Push, pop, and peek values to understand last-in, first-out (LIFO) behavior.',
+			queue: 'Interactive queue visualization. Enqueue, dequeue, and peek values to understand first-in, first-out (FIFO) behavior.',
+		},
+		sorting: {
+			bubble: 'Visualize bubble sort step by step with playback controls, pseudocode highlighting, and multiple data distributions.',
+			selection:
+				'Visualize selection sort step by step with playback controls, pseudocode highlighting, and multiple data distributions.',
+			insertion:
+				'Visualize insertion sort step by step with playback controls, pseudocode highlighting, and multiple data distributions.',
+			merge: 'Visualize merge sort step by step with playback controls, pseudocode highlighting, and multiple data distributions.',
+			quick: 'Visualize quicksort step by step with playback controls, pseudocode highlighting, and multiple data distributions.',
+			heap: 'Visualize heap sort step by step with playback controls, pseudocode highlighting, and multiple data distributions.',
+			searching: 'Visualize linear search and binary search step by step, with adjustable targets and playback controls.',
+			comparison:
+				'Compare sorting algorithms side by side across multiple dataset profiles and weigh comparisons, swaps, and speed together.',
+		},
+	},
+
 	description: {
 		title: 'Description',
 		noJs: 'Description content loads dynamically and JavaScript is currently disabled.',

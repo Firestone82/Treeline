@@ -10,5 +10,6 @@ export const load: PageServerLoad = async ({ params }) => {
 	return {
 		...descriptionData,
 		pageTitle: translate(locale, 'nav.about'),
+		metaDescription: translate(locale, 'seo.about'),
 	};
 };
