@@ -1,0 +1,29 @@
+{
+	"name": "Treeline – Interactive Data Structure & Algorithm Visualizer",
+	"short_name": "Treeline",
+	"description": "Interactive visualizer for learning data structures, sorting, and searching algorithms step by step.",
+	"id": "/en",
+	"start_url": "/en",
+	"scope": "/",
+	"display": "standalone",
+	"orientation": "any",
+	"background_color": "#ffffff",
+	"theme_color": "#16a34a",
+	"lang": "en",
+	"dir": "ltr",
+	"categories": ["education", "productivity", "utilities"],
+	"icons": [
+		{
+			"src": "/branch.svg",
+			"sizes": "any",
+			"type": "image/svg+xml",
+			"purpose": "any"
+		},
+		{
+			"src": "/icon-maskable.svg",
+			"sizes": "any",
+			"type": "image/svg+xml",
+			"purpose": "maskable"
+		}
+	]
+}
