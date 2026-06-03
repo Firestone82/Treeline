@@ -36,5 +36,6 @@ export const load: LayoutServerLoad = async ({ params, url }) => {
 	return {
 		...descriptionData,
 		pageTitle: translate(locale, titleKey),
+		metaDescription: translate(locale, `seo.dataStructures.${slug}`),
 	};
 };

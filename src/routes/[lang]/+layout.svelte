@@ -3,16 +3,27 @@
 
 	import Footer from '$lib/components/Footer.svelte';
 	import Nav from '$lib/components/Nav.svelte';
-	import { setLocaleContext } from '$lib/i18n';
+	import Seo from '$lib/components/Seo.svelte';
+	import { setLocaleContext, translate } from '$lib/i18n';
+	import { SITE_NAME } from '$lib/seo/config';
 
 	let { data, children } = $props();
 
 	setLocaleContext(data.lang);
+
+	const t = (key: string) => translate(data.lang, key);
+
+	const title = $derived(page.data.metaTitle ?? (page.data.pageTitle ? `${page.data.pageTitle} – ${SITE_NAME}` : t('seo.titleDefault')));
+	const description = $derived(page.data.metaDescription ?? t('seo.description'));
+	const keywords = $derived(page.data.metaKeywords ?? t('seo.keywords'));
 </script>
 
-<svelte:head>
-	<title>{page.data.pageTitle ? `${page.data.pageTitle} - Treeline` : 'Treeline'}</title>
-</svelte:head>
+<Seo
+	{title}
+	{description}
+	{keywords}
+	locale={data.lang}
+	pathname={page.url.pathname} />
 
 <div class="flex min-h-screen flex-col">
 	<Nav />
